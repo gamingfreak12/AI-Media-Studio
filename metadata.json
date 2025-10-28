@@ -1,0 +1,5 @@
+{
+  "name": "AI Media Studio",
+  "description": "An all-in-one AI tool to generate videos from images, create new images from text, and remove backgrounds from photos.",
+  "requestFramePermissions": []
+}
